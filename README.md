@@ -14,8 +14,6 @@ My research focuses on trustworthy AI for healthcare. I'm a graduate researcher 
 
 Outside the lab I [paint](#studio), swim and lift. I finished a 100 km swim challenge between October 2024 and October 2025, and I'm now chasing a 2× bodyweight squat and deadlift, plus a 90 kg bench press.
 
-<a href="https://zeroqiaoba.github.io/MER-Challenge/#program"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/news_rio_dark.png"><img src="assets/news_rio_light.png" width="100%" alt="News, Nov 10 2026: SymPO oral at ACM Multimedia 2026, Rio de Janeiro. 12:00 (UTC−3), Room Oceania IX, MRAC workshop."></picture></a>
-
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/h01_dark.png"><img src="assets/headers/h01_light.png" width="100%" alt="01 Research and systems"></picture></p>
 
 <a href="https://github.com/Chen-MouChin/SymPO-MER2026"><img src="assets/thumb_sympo.png" width="230" align="right" alt="SymPO pipeline"></a>
